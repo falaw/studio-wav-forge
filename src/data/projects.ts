@@ -12,6 +12,8 @@ import toraLostDoveCover from '@/assets/tora-lost-dove.jpg';
 import toraShineCover from '@/assets/tora-shine.jpg';
 import morpheusEtincelleCover from '@/assets/morpheus-etincelle.jpg';
 import babarTapeCover from '@/assets/babar-tape-vol1-cover.png.asset.json';
+import reverbsGuideCover from '@/assets/reverbs-guide-cover.jpg.asset.json';
+import reverbsGuidePdf from '@/assets/reverbs-studiowav.pdf.asset.json';
 
 export interface Project {
   id: string;
@@ -47,6 +49,7 @@ export interface Pack {
   icon?: string;
   coverImage?: string;
   description: string;
+  categoryLabel?: string;
   sampleCount: string;
   audioPreviewUrl?: string;
   downloadUrl?: string;
@@ -277,6 +280,18 @@ export const sfxPacks: Pack[] = [
     sampleCount: '50+ Samples',
     downloadUrl: 'https://www.dropbox.com/scl/fo/dyzavbdytgcr3ckcs5va6/ACgbw9de7X0DUD5Jg2rBvvI?rlkey=zgnb2ydstmwh6audgti49yh6b&st=vfc50lg0&dl=1',
     samples: packzieuSamples,
+  },
+  {
+    id: 'reverbs-guide',
+    title: 'LES REVERBS DES INGÉS SON',
+    price: 'GRATUIT',
+    isFree: true,
+    badge: 'GUIDE PDF',
+    coverImage: reverbsGuideCover.url,
+    categoryLabel: 'GUIDE PDF — STUDIOWAV',
+    description: 'Le guide StudioWav par Falaw : une sélection de réverbes classées par gammes de prix, des plugins gratuits aux solutions haut de gamme, avec des liens pour les découvrir.',
+    sampleCount: 'PDF · 4 pages',
+    downloadUrl: reverbsGuidePdf.url,
   },
   {
     id: 'analog-hits',

@@ -79,7 +79,7 @@ const PackDetailModal = ({ pack, isOpen, onClose }: PackDetailModalProps) => {
               className="flex flex-col justify-center"
             >
               <span className="text-xs uppercase tracking-studio text-muted-foreground mb-4">
-                SOUND DESIGN PACK
+                {pack.categoryLabel || 'SOUND DESIGN PACK'}
               </span>
               
               <h1 className="text-4xl md:text-6xl font-black tracking-tighter mb-8 text-foreground uppercase">
